@@ -1,5 +1,7 @@
 # 汐见港 · 海钓与航海
 
+[**在线游玩汐见港**](https://dtgh094.github.io/shiomi-harbor-game/) · 推荐使用支持 WebGL 2 的桌面浏览器，首次打开请稍候。
+
 在太阳雨中的渔港步行、出海钓鱼、探索海上平台，给黑潮灯船送去备用灯箱。
 
 [**下载 shiomi-harbor-game.zip**](https://github.com/dtgh094/shiomi-harbor-game/releases/download/v1.0.0/shiomi-harbor-game.zip)
