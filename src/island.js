@@ -1,0 +1,41 @@
+import {finishBeads} from './raindrops.js';
+import {fishing} from './activities.js';
+import {quays} from './quay.js';
+import {beacon} from './beacon.js';
+import {seabed} from './seabed.js';
+import {fleet,serviceBerth} from './sailing.js';
+import {wharfMarket} from './market.js';
+import {waitingRoom} from './station.js';
+import {hillside} from './hillside.js';
+import {schoolThings} from './afterschool.js';
+import {slipway} from './slipway.js';
+import {portCat} from './cat.js';
+import {street} from './street.js';
+import {gear} from './gear.js';
+import {weather} from './weather.js';
+import {seabirds} from './gulls.js';
+import {reverseDetails} from './reverse.js';
+export function buildHarbor(p){
+ quays(p);
+ const finishTower=beacon(p);
+ seabed(p);
+ fleet(p);
+ wharfMarket(p);
+ waitingRoom(p);
+ const fitOut=hillside(p);
+ schoolThings(p);
+ slipway(p);
+ portCat(p);
+ street(p);
+ gear(p);
+ weather(p);
+ seabirds(p);
+ reverseDetails(p);
+ serviceBerth(p);
+ fitOut();
+ finishTower();
+ fishing(p);
+ finishBeads();
+}
+export {livePosition,tour} from './tour.js';
+
